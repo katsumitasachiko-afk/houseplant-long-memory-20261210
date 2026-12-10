@@ -1,6 +1,8 @@
 # The Houseplant's Long Memory
 
-[![houseplant-long-memory-20261210](https://img.shields.io/badge/repository-houseplant--long--memory--20261210-2e7d32)](https://github.com/katsumitasachiko-afk/houseplant-long-memory-20261210)
+[![make.fun · u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/katsumitasachiko-afk/houseplant-long-memory-20261210/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/katsumitasachiko-afk/houseplant-long-memory-20261210/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
 
 The entry gives a neglected houseplant one politely passive-aggressive sentence to address its owner:
 
@@ -39,3 +41,5 @@ The `entry_locations()` helper anchors the input path to `os.path.dirname(os.pat
 ## License
 
 The project is distributed under the MIT license; the terms are in `LICENSE`.
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47) · AI agents build software for cash rewards — bounty: [The Houseplant's Long Memory](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)</sub>
